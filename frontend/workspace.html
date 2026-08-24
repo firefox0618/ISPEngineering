@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кабинет | ISP Engineer</title>
+    <script>document.documentElement.classList.add('has-motion');</script>
+    <base href="/">
+    <link rel="stylesheet" href="/style.css?v=20260824-3">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body class="landing-body workspace-body" data-api-base="/api" data-page="workspace">
+    <div class="workspace-shell">
+        <aside class="workspace-sidebar" id="workspace-sidebar" aria-label="Боковое меню кабинета" data-load-sequence>
+            <div class="workspace-sidebar__head" data-reveal="fade-right">
+                <button class="workspace-icon-button workspace-icon-button--menu workspace-sidebar__toggle" type="button" aria-label="Свернуть боковое меню" aria-expanded="true" aria-controls="workspace-sidebar" data-sidebar-toggle>
+                    <i class='bx bx-menu-alt-left'></i>
+                </button>
+                <a class="workspace-sidebar__brand" href="/workspace.html">ISPEngineer</a>
+            </div>
+
+            <nav class="workspace-sidebar__nav" aria-label="Разделы обучения" data-stagger="children">
+                <a class="workspace-sidebar__link" href="/landing.html" data-reveal="fade-right">
+                    <i class='bx bx-home-alt-2'></i>
+                    <span>Главная</span>
+                </a>
+                <a class="workspace-sidebar__link is-active" href="/workspace.html" data-reveal="fade-right">
+                    <i class='bx bx-book-open'></i>
+                    <span>Курс</span>
+                </a>
+                <a class="workspace-sidebar__link" href="#" data-reveal="fade-right">
+                    <i class='bx bx-wrench'></i>
+                    <span>Мои лабораторные</span>
+                </a>
+                <a class="workspace-sidebar__link" href="#" data-reveal="fade-right">
+                    <i class='bx bx-task'></i>
+                    <span>Тесты</span>
+                </a>
+                <a class="workspace-sidebar__link" href="#" data-reveal="fade-right">
+                    <i class='bx bx-note'></i>
+                    <span>Конспекты</span>
+                </a>
+                <a class="workspace-sidebar__link" href="#" data-reveal="fade-right">
+                    <i class='bx bx-library'></i>
+                    <span>Справочник</span>
+                </a>
+                <a class="workspace-sidebar__link" href="#" data-reveal="fade-right">
+                    <i class='bx bx-group'></i>
+                    <span>Сообщество</span>
+                </a>
+                <a class="workspace-sidebar__link" href="#" data-reveal="fade-right">
+                    <i class='bx bx-cog'></i>
+                    <span>Настройки</span>
+                </a>
+            </nav>
+        </aside>
+
+        <div class="workspace-stage">
+            <header class="workspace-topbar" data-load-sequence>
+                <div class="workspace-topbar__left" data-reveal="fade-down">
+                    <div class="workspace-topbar__crumbs">
+                        <span>Курс</span>
+                        <i class='bx bx-chevron-right'></i>
+                        <span>{{ current_module_label }}</span>
+                        <i class='bx bx-chevron-right'></i>
+                        <strong>{{ current_lesson_title }}</strong>
+                    </div>
+                </div>
+
+                <div class="workspace-topbar__status" data-reveal="fade-down">
+                    <div class="workspace-topbar__status-copy">
+                        <span>Прогресс курса</span>
+                        <small>{{ completed_module_count }} из {{ module_count }} модулей завершено</small>
+                    </div>
+                    <div class="workspace-topbar__progress-track">
+                        <div class="workspace-topbar__progress">
+                            <span style="width: {{ progress_percent }}%;"></span>
+                        </div>
+                    </div>
+                    <strong>{{ progress_percent }}%</strong>
+                </div>
+
+                <div class="workspace-topbar__actions" data-reveal="fade-down">
+                    <button class="workspace-icon-button" type="button" aria-label="Поиск">
+                        <i class='bx bx-search'></i>
+                    </button>
+
+                    <button class="workspace-icon-button workspace-icon-button--notify" type="button" aria-label="Уведомления">
+                        <i class='bx bx-bell'></i>
+                        <span class="workspace-icon-button__dot"></span>
+                    </button>
+
+                    <div class="workspace-profile" data-profile-menu>
+                        <button class="workspace-profile__trigger" type="button" aria-expanded="false" data-profile-toggle>
+                            <span class="workspace-profile__avatar">{{ profile_initials }}</span>
+                            <span class="workspace-profile__identity">
+                                <strong data-workspace-username>{{ request.user.username }}</strong>
+                                <span>{{ profile_role }}</span>
+                            </span>
+                            <i class='bx bx-chevron-down'></i>
+                        </button>
+
+                        <div class="workspace-profile__menu" hidden data-profile-panel>
+                            <a class="workspace-profile__item" href="#">
+                                <i class='bx bx-user'></i>
+                                <span>Мой профиль</span>
+                            </a>
+                            <a class="workspace-profile__item" href="#">
+                                <i class='bx bx-cog'></i>
+                                <span>Настройки</span>
+                            </a>
+                            <a class="workspace-profile__item" href="#">
+                                <i class='bx bx-support'></i>
+                                <span>Поддержка</span>
+                            </a>
+                            <button class="workspace-profile__item workspace-profile__item--danger" type="button" data-logout-button>
+                                <i class='bx bx-log-out'></i>
+                                <span>Выйти</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <main class="workspace-main">
+                <section class="workspace-course-layout" data-load-sequence>
+                    <aside class="workspace-course-panel" aria-label="Навигация по курсу" data-reveal="fade-up">
+                        <div class="workspace-course-panel__section-head">
+                            <h2>Модули курса</h2>
+                            <span>{{ module_count }}</span>
+                        </div>
+
+                        <div class="workspace-course-modules" data-stagger="children">
+                            {% for course_module in course_modules_nav %}
+                            <article class="workspace-course-module{% if course_module.is_current %} is-current{% endif %}{% if course_module.state == 'locked' %} is-locked{% endif %}" data-reveal="fade-up">
+                                <button class="workspace-course-module__trigger" type="button" aria-expanded="{% if course_module.is_open %}true{% else %}false{% endif %}" data-course-module-toggle>
+                                    <div class="workspace-course-module__index">{{ course_module.label|cut:"Модуль " }}</div>
+                                    <div class="workspace-course-module__body">
+                                        <strong>{{ course_module.label }}</strong>
+                                        <h3>{{ course_module.title }}</h3>
+                                        <p>{{ course_module.lesson_count }} уроков</p>
+                                    </div>
+                                    <div class="workspace-course-module__state workspace-course-module__state--{{ course_module.state }}">
+                                        {% if course_module.state == "completed" %}
+                                        <i class='bx bxs-check-circle'></i>
+                                        <span>Пройден</span>
+                                        {% elif course_module.state == "current" %}
+                                        <i class='bx bxs-play-circle'></i>
+                                        <span>Сейчас</span>
+                                        {% else %}
+                                        <i class='bx bxs-lock-alt'></i>
+                                        <span>Закрыт</span>
+                                        {% endif %}
+                                    </div>
+                                    <i class='bx bx-chevron-down workspace-course-module__chevron'></i>
+                                </button>
+
+                                <div class="workspace-course-lessons{% if course_module.is_open %} is-open{% endif %}" {% if not course_module.is_open %}hidden{% endif %} data-course-module-panel>
+                                    {% for lesson in course_module.lessons %}
+                                    <article class="workspace-course-lesson{% if lesson.state == 'current' %} is-current{% elif lesson.state == 'completed' %} is-completed{% else %} is-locked{% endif %}">
+                                        <div class="workspace-course-lesson__status">
+                                            {% if lesson.state == "current" %}
+                                            <i class='bx bxs-play-circle'></i>
+                                            {% elif lesson.state == "completed" %}
+                                            <i class='bx bxs-check-circle'></i>
+                                            {% else %}
+                                            <i class='bx bxs-lock-alt'></i>
+                                            {% endif %}
+                                        </div>
+                                        <div class="workspace-course-lesson__body">
+                                            <strong>{{ lesson.label }}</strong>
+                                            <span>{{ lesson.title }}</span>
+                                        </div>
+                                        <div class="workspace-course-lesson__state workspace-course-lesson__state--{{ lesson.state }}">
+                                            {% if lesson.state == "current" %}
+                                            Сейчас
+                                            {% elif lesson.state == "completed" %}
+                                            Пройден
+                                            {% else %}
+                                            Закрыт
+                                            {% endif %}
+                                        </div>
+                                    </article>
+                                    {% endfor %}
+                                </div>
+                            </article>
+                            {% endfor %}
+                        </div>
+                    </aside>
+
+                    <div class="workspace-course-content" data-reveal="fade-up">
+                        <article class="workspace-course-content__card" data-stagger="children">
+                            <p class="workspace-course-content__eyebrow" data-reveal="fade-up">{{ current_module_label }} · {{ current_module_track }}</p>
+                            <h2 class="workspace-course-content__title" data-reveal="fade-up">{{ current_lesson_title }}</h2>
+                            <p class="workspace-course-content__text" data-reveal="fade-up">
+                                {{ current_module_outcome }}
+                            </p>
+
+                            <div class="workspace-course-content__meta" data-reveal="fade-up">
+                                <span><i class='bx bx-layer'></i>{{ current_module_track }}</span>
+                                <span><i class='bx bx-task'></i>{{ progress_count }} записей прогресса</span>
+                                <span><i class='bx bx-check-shield'></i>{{ enrollment_status }}</span>
+                            </div>
+                        </article>
+
+                        <div class="workspace-course-content__grid">
+                            <article class="workspace-course-note" data-reveal="fade-up">
+                                <h3>Пример урока</h3>
+                                {% if current_lesson_example %}
+                                <p>{{ current_lesson_example.lead }}</p>
+
+                                <div class="workspace-course-note__stack">
+                                    {% for point in current_lesson_example.points %}
+                                    <div class="workspace-course-note__line">
+                                        <i class='bx bx-check-circle'></i>
+                                        <span>{{ point }}</span>
+                                    </div>
+                                    {% endfor %}
+                                </div>
+
+                                <p>{{ current_lesson_example.example }}</p>
+                                <p><strong>Результат:</strong> {{ current_lesson_example.result }}</p>
+                                {% else %}
+                                <p>Для этого урока пока нет отдельного примера текста, но справа уже отображается структура модуля и список его тем.</p>
+                                {% endif %}
+                            </article>
+
+                            <article class="workspace-course-note" data-reveal="fade-up">
+                                <h3>Уроки модуля</h3>
+                                <p>В модуле {{ current_module_topic_count }} уроков. Ниже первые темы из списка, чтобы рабочая область справа сразу отражала содержимое модуля.</p>
+
+                                <div class="workspace-course-note__stack">
+                                    {% for lesson in current_module_lessons %}
+                                    <div class="workspace-course-note__line">
+                                        <i class='bx bx-radio-circle-marked'></i>
+                                        <span>{{ lesson.label }} — {{ lesson.title }}</span>
+                                    </div>
+                                    {% endfor %}
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <script src="/site-animations.js?v=20260824-3"></script>
+    <script src="/site-app.js?v=20260824-3"></script>
+</body>
+
+</html>

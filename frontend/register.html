@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация | ISP Engineer</title>
+    <script>document.documentElement.classList.add('has-motion');</script>
+    <base href="/">
+    <link rel="stylesheet" href="/style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body data-api-base="/api" data-auth-success-url="/workspace.html">
+    <main class="page-shell">
+        <section class="login-panel" aria-label="Форма регистрации">
+            <form class="login-form login-form--register" data-load-sequence data-stagger="children" data-auth-form="register" novalidate>
+                <a class="home-link" href="/landing.html" data-reveal="fade-up">
+                    <i class='bx bx-chevron-left'></i>
+                    <span>На главную</span>
+                </a>
+
+                <h1 data-reveal="fade-up">Регистрация</h1>
+                <div class="auth-feedback" data-auth-feedback data-reveal="fade-up" aria-live="polite"></div>
+
+                <label class="input-box" data-reveal="fade-up">
+                    <input type="text" name="username" placeholder="Имя пользователя" aria-label="Имя пользователя" required>
+                    <i class='bx bxs-user'></i>
+                </label>
+
+                <label class="input-box" data-reveal="fade-up">
+                    <input type="email" name="email" placeholder="Электронная почта" aria-label="Электронная почта" required>
+                    <i class='bx bxs-envelope'></i>
+                </label>
+
+                <label class="input-box" data-reveal="fade-up">
+                    <input type="password" name="password" placeholder="Пароль" aria-label="Пароль" required>
+                    <i class='bx bxs-lock-alt'></i>
+                </label>
+
+                <label class="input-box" data-reveal="fade-up">
+                    <input type="password" name="password_confirm" placeholder="Подтвердите пароль" aria-label="Подтвердите пароль" required>
+                    <i class='bx bxs-check-shield'></i>
+                </label>
+
+                <div class="options-row options-row--register" data-reveal="fade-up">
+                    <label class="remember-me">
+                        <input type="checkbox">
+                        <span>Я согласен с условиями</span>
+                    </label>
+
+                    <a href="/index.html">Назад ко входу</a>
+                </div>
+
+                <button class="login-button" type="submit" data-reveal="fade-up">Создать аккаунт</button>
+
+                <p class="register-copy" data-reveal="fade-up">
+                    Уже есть аккаунт?
+                    <a href="/index.html">Войти</a>
+                </p>
+            </form>
+        </section>
+    </main>
+    <script src="/site-animations.js"></script>
+    <script src="/auth.js"></script>
+</body>
+
+</html>

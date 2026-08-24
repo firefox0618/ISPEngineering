@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход | ISP Engineer</title>
+    <script>document.documentElement.classList.add('has-motion');</script>
+    <base href="/">
+    <link rel="stylesheet" href="/style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body data-api-base="/api" data-auth-success-url="/workspace.html">
+    <main class="page-shell">
+        <section class="login-panel" aria-label="Форма входа">
+            <form class="login-form" data-load-sequence data-stagger="children" data-auth-form="login" novalidate>
+                <a class="home-link" href="/landing.html" data-reveal="fade-up">
+                    <i class='bx bx-chevron-left'></i>
+                    <span>На главную</span>
+                </a>
+
+                <h1 data-reveal="fade-up">Вход</h1>
+                <div class="auth-feedback" data-auth-feedback data-reveal="fade-up" aria-live="polite"></div>
+
+                <label class="input-box" data-reveal="fade-up">
+                    <input type="text" name="login" placeholder="Имя пользователя или email" aria-label="Имя пользователя или email" required>
+                    <i class='bx bxs-user'></i>
+                </label>
+
+                <label class="input-box" data-reveal="fade-up">
+                    <input type="password" name="password" placeholder="Пароль" aria-label="Пароль" required>
+                    <i class='bx bxs-lock-alt'></i>
+                </label>
+
+                <div class="options-row" data-reveal="fade-up">
+                    <label class="remember-me">
+                        <input type="checkbox">
+                        <span>Запомнить меня</span>
+                    </label>
+
+                    <a href="#">Забыли пароль?</a>
+                </div>
+
+                <button class="login-button" type="submit" data-reveal="fade-up">Войти</button>
+
+                <p class="register-copy" data-reveal="fade-up">
+                    Нет аккаунта?
+                    <a href="/register.html">Зарегистрироваться</a>
+                </p>
+            </form>
+        </section>
+    </main>
+    <script src="/site-animations.js"></script>
+    <script src="/auth.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISPEngineer</title>
+    <script>document.documentElement.classList.add('has-motion');</script>
+    <base href="/">
+    <link rel="stylesheet" href="/style.css?v=20260824-4">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body class="landing-body" data-api-base="/api" data-page="landing">
+    <div class="site-preloader" data-preloader="site" aria-hidden="true">
+        <div class="site-preloader__inner">
+            <span class="site-preloader__label">ISPEngineer</span>
+            <div class="site-preloader__track">
+                <span class="site-preloader__line"></span>
+            </div>
+        </div>
+    </div>
+
+    <header class="landing-header" data-load-sequence>
+        <nav class="landing-nav" aria-label="Основная навигация" data-reveal="fade-down">
+            <a class="landing-brand" href="/landing.html">ISPEngineer</a>
+
+            <div class="landing-links">
+                <a class="landing-link" href="/landing.html">Главная</a>
+                <a class="landing-link" href="#about-course">О курсе</a>
+            </div>
+
+            <a class="landing-login" href="/index.html" data-auth-link>Войти</a>
+        </nav>
+    </header>
+
+    <main class="landing-main">
+        <section class="landing-hero" aria-label="Hero section" data-load-sequence>
+            <div class="landing-copy" data-stagger="children">
+                <h1 class="landing-title" data-reveal="fade-up">
+                    <span class="landing-title-top">Стань инженером</span>
+                    <span class="landing-title-accent">сетей с нуля</span>
+                </h1>
+
+                <p class="landing-description" data-reveal="fade-up">
+                    Практический курс о сетях от основ до уровня инженера провайдера.
+                    Теория, практика и реальные кейсы.
+                </p>
+
+                <div class="landing-cta-row" data-reveal="fade-up">
+                    <a class="landing-primary-cta" href="/register.html" data-primary-cta>
+                        <i class='bx bxs-rocket'></i>
+                        <span data-primary-cta-label>Начать бесплатно</span>
+                    </a>
+
+                    <a class="landing-secondary-cta" href="#about-course">
+                        <i class='bx bxs-book-open'></i>
+                        <span>Смотреть программу</span>
+                    </a>
+                </div>
+
+                <div class="landing-stats" aria-label="Преимущества курса" data-reveal="fade-up" data-stagger="children">
+                    <article class="landing-stat" data-reveal="fade-up">
+                        <div class="landing-stat-icon">
+                            <i class='bx bx-collection'></i>
+                        </div>
+                        <p>20 модулей<br>готовый путь обучения</p>
+                    </article>
+
+                    <article class="landing-stat" data-reveal="fade-up">
+                        <div class="landing-stat-icon">
+                            <i class='bx bx-network-chart'></i>
+                        </div>
+                        <p>Практика<br>и лабораторные</p>
+                    </article>
+
+                    <article class="landing-stat" data-reveal="fade-up">
+                        <div class="landing-stat-icon">
+                            <i class='bx bx-certification'></i>
+                        </div>
+                        <p>Сертификат<br>по завершении</p>
+                    </article>
+                </div>
+            </div>
+
+            <div class="landing-visual-wrap" aria-hidden="true">
+                <div class="landing-visual-frame" data-reveal="fade-right">
+                    <img class="landing-visual" src="/landing-right-hero.png" alt="">
+                </div>
+            </div>
+        </section>
+
+        <section class="course-preview" id="about-course" aria-labelledby="course-preview-title">
+            <div class="course-preview__layout">
+                <div class="course-preview__copy" data-stagger="children">
+                    <span class="course-preview__eyebrow" data-reveal="fade-up">О курсе</span>
+                    <h2 class="course-preview__title" id="course-preview-title" data-reveal="fade-up">О курсе</h2>
+                    <p class="course-preview__text" data-reveal="fade-up">
+                        Пошаговый путь от базовых понятий сетей до уровня инженера провайдера.
+                        Теория, практика, схемы, тесты и лабораторные — чтобы вы уверенно
+                        работали с сетями в реальных проектах.
+                    </p>
+
+                    <div class="course-preview__cards" aria-label="Что входит в курс" data-reveal="fade-up" data-stagger="children">
+                        <article class="course-preview__card" data-reveal="fade-up">
+                            <div class="course-preview__icon">
+                                <i class='bx bxs-book-open'></i>
+                            </div>
+                            <div>
+                                <h3>Теория</h3>
+                                <p>Понятные объяснения</p>
+                            </div>
+                        </article>
+
+                        <article class="course-preview__card" data-reveal="fade-up">
+                            <div class="course-preview__icon">
+                                <i class='bx bx-network-chart'></i>
+                            </div>
+                            <div>
+                                <h3>Схемы</h3>
+                                <p>Визуальные разборы</p>
+                            </div>
+                        </article>
+
+                        <article class="course-preview__card" data-reveal="fade-up">
+                            <div class="course-preview__icon">
+                                <i class='bx bx-task'></i>
+                            </div>
+                            <div>
+                                <h3>Тесты</h3>
+                                <p>Проверка знаний</p>
+                            </div>
+                        </article>
+
+                        <article class="course-preview__card" data-reveal="fade-up">
+                            <div class="course-preview__icon">
+                                <i class='bx bxs-flask'></i>
+                            </div>
+                            <div>
+                                <h3>Лабораторные</h3>
+                                <p>Проверка на реальных стендах</p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="course-preview__hint" data-reveal="fade-up">
+                        <div class="course-preview__hint-icon">
+                            <i class='bx bx-pointer'></i>
+                        </div>
+                        <div>
+                            <strong>Кликните по модулю</strong>
+                            <span>чтобы посмотреть содержание</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-preview__map" aria-label="Схема модулей курса">
+                    <div class="course-preview__map-scroll">
+                        <div class="course-preview__map-track is-visible" data-route="modules">
+                            <article class="course-module-pill course-module-pill--right course-module-pill--done">
+                                <span class="course-module-pill__index">1</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-globe'></i></div>
+                                <span class="course-module-pill__label">Что такое сеть</span>
+                                <span class="course-module-pill__status"><i class='bx bx-check'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--left course-module-pill--done">
+                                <span class="course-module-pill__index">2</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-world'></i></div>
+                                <span class="course-module-pill__label">LAN и WAN</span>
+                                <span class="course-module-pill__status"><i class='bx bx-check'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--right course-module-pill--done">
+                                <span class="course-module-pill__index">3</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-server'></i></div>
+                                <span class="course-module-pill__label">Узел сети</span>
+                                <span class="course-module-pill__status"><i class='bx bx-check'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--left course-module-pill--active">
+                                <span class="course-module-pill__index">4</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-desktop'></i></div>
+                                <span class="course-module-pill__label">Клиент и сервер</span>
+                                <span class="course-module-pill__target"></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--right course-module-pill--locked">
+                                <span class="course-module-pill__index">5</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-transfer'></i></div>
+                                <span class="course-module-pill__label">Пакет и кадр</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--left course-module-pill--locked">
+                                <span class="course-module-pill__index">6</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-hash'></i></div>
+                                <span class="course-module-pill__label">IP-адрес</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--right course-module-pill--locked">
+                                <span class="course-module-pill__index">7</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-id-card'></i></div>
+                                <span class="course-module-pill__label">MAC-адрес</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--left course-module-pill--locked">
+                                <span class="course-module-pill__index">8</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-git-compare'></i></div>
+                                <span class="course-module-pill__label">IP vs MAC</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--right course-module-pill--locked">
+                                <span class="course-module-pill__index">9</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-plug'></i></div>
+                                <span class="course-module-pill__label">Порт</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--left course-module-pill--locked">
+                                <span class="course-module-pill__index">10</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-code-curly'></i></div>
+                                <span class="course-module-pill__label">Протокол</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--right course-module-pill--locked">
+                                <span class="course-module-pill__index">11</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-network-chart'></i></div>
+                                <span class="course-module-pill__label">Коммутация</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--left course-module-pill--locked">
+                                <span class="course-module-pill__index">12</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-map-alt'></i></div>
+                                <span class="course-module-pill__label">Маршрутизация</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--right course-module-pill--locked">
+                                <span class="course-module-pill__index">13</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-git-branch'></i></div>
+                                <span class="course-module-pill__label">Путь пакета</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--left course-module-pill--locked">
+                                <span class="course-module-pill__index">14</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-layer'></i></div>
+                                <span class="course-module-pill__label">Модель OSI</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--right course-module-pill--locked">
+                                <span class="course-module-pill__index">15</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-layer-plus'></i></div>
+                                <span class="course-module-pill__label">Уровни OSI</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--left course-module-pill--locked">
+                                <span class="course-module-pill__index">16</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-cube'></i></div>
+                                <span class="course-module-pill__label">Модель TCP/IP</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--right course-module-pill--locked">
+                                <span class="course-module-pill__index">17</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-shuffle'></i></div>
+                                <span class="course-module-pill__label">OSI vs TCP/IP</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--left course-module-pill--locked">
+                                <span class="course-module-pill__index">18</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-collection'></i></div>
+                                <span class="course-module-pill__label">Протоколы и уровни</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--right course-module-pill--locked">
+                                <span class="course-module-pill__index">19</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-package'></i></div>
+                                <span class="course-module-pill__label">Инкапсуляция</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--left course-module-pill--locked">
+                                <span class="course-module-pill__index">20</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-link-alt'></i></div>
+                                <span class="course-module-pill__label">Связь протоколов</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--right course-module-pill--locked">
+                                <span class="course-module-pill__index">21</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-devices'></i></div>
+                                <span class="course-module-pill__label">Оборудование</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--left course-module-pill--locked">
+                                <span class="course-module-pill__index">22</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-git-merge'></i></div>
+                                <span class="course-module-pill__label">Коммутатор</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--right course-module-pill--locked">
+                                <span class="course-module-pill__index">23</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-directions'></i></div>
+                                <span class="course-module-pill__label">Маршрутизатор</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--left course-module-pill--locked">
+                                <span class="course-module-pill__index">24</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-shield-quarter'></i></div>
+                                <span class="course-module-pill__label">Межсетевой экран</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--right course-module-pill--locked">
+                                <span class="course-module-pill__index">25</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-wifi'></i></div>
+                                <span class="course-module-pill__label">Точка доступа</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--left course-module-pill--locked">
+                                <span class="course-module-pill__index">26</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-data'></i></div>
+                                <span class="course-module-pill__label">Сервер в сети</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--right course-module-pill--locked">
+                                <span class="course-module-pill__index">27</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-broadcast'></i></div>
+                                <span class="course-module-pill__label">BNG / BRAS</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+
+                            <article class="course-module-pill course-module-pill--left course-module-pill--locked">
+                                <span class="course-module-pill__index">28</span>
+                                <div class="course-module-pill__icon"><i class='bx bx-shape-polygon'></i></div>
+                                <span class="course-module-pill__label">Топологии сети</span>
+                                <span class="course-module-pill__status"><i class='bx bx-lock-alt'></i></span>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="course-preview__panel" id="course-module-panel" data-panel-animate hidden aria-live="polite">
+                    <div class="course-preview__panel-head">
+                        <div>
+                            <span class="course-preview__panel-kicker" id="course-panel-kicker">Модуль 1</span>
+                            <h3 class="course-preview__panel-title" id="course-panel-title">Что такое сеть</h3>
+                        </div>
+                        <button class="course-preview__panel-close" id="course-panel-close" type="button" aria-label="Закрыть карточку модуля">
+                            <i class='bx bx-x'></i>
+                        </button>
+                    </div>
+
+                    <div class="course-preview__panel-topline">
+                        <p class="course-preview__panel-description" id="course-panel-description">
+                            Разбираемся, зачем нужна сеть, какие задачи она решает и как устройства обмениваются данными.
+                        </p>
+                        <div class="course-preview__panel-badge">
+                            <i class='bx bx-server'></i>
+                        </div>
+                    </div>
+
+                    <div class="course-preview__panel-divider"></div>
+
+                    <div class="course-preview__panel-lessons-head">
+                        <span>Уроки в модуле</span>
+                        <b id="course-panel-count">5</b>
+                    </div>
+
+                    <div class="course-preview__panel-lessons" id="course-panel-lessons"></div>
+
+                    <button class="course-preview__panel-cta" id="course-panel-cta" type="button">Перейти к модулю</button>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <script src="/site-animations.js?v=20260824-4"></script>
+    <script src="/site-app.js?v=20260824-4"></script>
+    <script>
+        (() => {
+            const moduleDetails = {
+                1: {
+                    title: "Что такое сеть",
+                    description: "Разбираемся, зачем нужна сеть, какие задачи она решает и как устройства обмениваются данными.",
+                    icon: "bx-globe",
+                    lessons: [
+                        ["Что такое сеть", "8 мин"],
+                        ["Где встречаются сети", "11 мин"],
+                        ["Сетевые узлы вокруг нас", "14 мин"],
+                        ["Почему сети важны в инфраструктуре", "12 мин"],
+                        ["Мини-проверка: роль сети", "9 мин"],
+                    ],
+                },
+                2: {
+                    title: "LAN и WAN",
+                    description: "Сравниваем локальные и глобальные сети, понимаем их масштаб, отличия и типовые сценарии применения.",
+                    icon: "bx-world",
+                    lessons: [
+                        ["Что такое LAN", "9 мин"],
+                        ["Что такое WAN", "10 мин"],
+                        ["Отличия по масштабу", "13 мин"],
+                        ["Примеры из реальной инфраструктуры", "16 мин"],
+                        ["Мини-квиз по LAN и WAN", "8 мин"],
+                    ],
+                },
+                3: {
+                    title: "Узел сети",
+                    description: "Разбираемся, из чего состоит сетевой узел и как устройства взаимодействуют в сети.",
+                    icon: "bx-server",
+                    lessons: [
+                        ["Что такое узел сети", "10 мин"],
+                        ["Сетевые интерфейсы", "15 мин"],
+                        ["MAC и IP адреса", "20 мин"],
+                        ["Таблица ARP", "18 мин"],
+                        ["Практика: исследуем узел", "25 мин"],
+                    ],
+                },
+                4: {
+                    title: "Клиент и сервер",
+                    description: "Показываем роли клиента и сервера, как между ними распределяются запросы, ответы и сетевые сервисы.",
+                    icon: "bx-desktop",
+                    lessons: [
+                        ["Клиентская роль", "9 мин"],
+                        ["Что делает сервер", "12 мин"],
+                        ["Запрос и ответ", "16 мин"],
+                        ["Примеры сетевых сервисов", "14 мин"],
+                        ["Практика: модель клиент-сервер", "22 мин"],
+                    ],
+                },
+                5: {
+                    title: "Пакет и кадр",
+                    description: "Смотрим, как данные упаковываются на разных уровнях и чем отличаются пакет, кадр и сегмент.",
+                    icon: "bx-transfer",
+                    lessons: [
+                        ["Пакет, кадр и сегмент", "11 мин"],
+                        ["Как данные упаковываются", "14 мин"],
+                        ["Разница между уровнями", "15 мин"],
+                        ["Где что видно в трафике", "17 мин"],
+                        ["Мини-практика по разбору трафика", "24 мин"],
+                    ],
+                },
+                6: {
+                    title: "IP-адрес",
+                    description: "Разбираем назначение IP-адреса, структуру адресации и её роль в доставке пакетов.",
+                    icon: "bx-hash",
+                    lessons: [
+                        ["Что такое IP-адрес", "10 мин"],
+                        ["IPv4 и базовая запись", "13 мин"],
+                        ["Хост и сеть", "17 мин"],
+                        ["Зачем нужен IP в маршрутизации", "16 мин"],
+                        ["Проверка адресации", "12 мин"],
+                    ],
+                },
+                7: {
+                    title: "MAC-адрес",
+                    description: "Понимаем роль MAC-адресов на канальном уровне и то, как устройства находят друг друга внутри сегмента.",
+                    icon: "bx-id-card",
+                    lessons: [
+                        ["Что такое MAC-адрес", "8 мин"],
+                        ["Канальный уровень", "12 мин"],
+                        ["Как коммутатор видит MAC", "14 мин"],
+                        ["MAC в локальном сегменте", "15 мин"],
+                        ["Проверка по таблице MAC", "11 мин"],
+                    ],
+                },
+                8: {
+                    title: "IP vs MAC",
+                    description: "Сравниваем назначение IP и MAC, чтобы не путать логическую и физическую адресацию.",
+                    icon: "bx-git-compare",
+                    lessons: [
+                        ["IP и MAC: роль каждого", "11 мин"],
+                        ["Логическая и физическая адресация", "13 мин"],
+                        ["Когда используется IP", "14 мин"],
+                        ["Когда используется MAC", "14 мин"],
+                        ["Сравнительная практика", "18 мин"],
+                    ],
+                },
+                9: {
+                    title: "Порт",
+                    description: "Разбираем, как порты помогают различать приложения и сервисы на одном устройстве.",
+                    icon: "bx-plug",
+                    lessons: [
+                        ["Что такое порт", "8 мин"],
+                        ["TCP и UDP-порты", "12 мин"],
+                        ["Известные сервисные порты", "14 мин"],
+                        ["Сокеты и приложения", "16 мин"],
+                        ["Проверка по портам", "10 мин"],
+                    ],
+                },
+                10: {
+                    title: "Протокол",
+                    description: "Формируем базовое понимание протоколов как набора правил для сетевого взаимодействия.",
+                    icon: "bx-code-curly",
+                    lessons: [
+                        ["Что такое протокол", "8 мин"],
+                        ["Протокол как правило обмена", "12 мин"],
+                        ["Примеры сетевых протоколов", "16 мин"],
+                        ["Где протоколы встречаются в сети", "13 мин"],
+                        ["Мини-тест по протоколам", "9 мин"],
+                    ],
+                },
+                11: {
+                    title: "Коммутация",
+                    description: "Разбираем, как коммутатор пересылает кадры и строит таблицу адресов внутри L2-сегмента.",
+                    icon: "bx-network-chart",
+                    lessons: [
+                        ["Что делает коммутатор", "10 мин"],
+                        ["Пересылка по MAC", "14 мин"],
+                        ["MAC-таблица", "18 мин"],
+                        ["Flooding и неизвестный unicast", "18 мин"],
+                        ["Практика по коммутации", "24 мин"],
+                    ],
+                },
+                12: {
+                    title: "Маршрутизация",
+                    description: "Понимаем, как маршрутизатор выбирает путь и зачем в сети нужен L3-уровень.",
+                    icon: "bx-map-alt",
+                    lessons: [
+                        ["Что делает маршрутизатор", "11 мин"],
+                        ["L3 и выбор пути", "14 мин"],
+                        ["Маршрут по умолчанию", "16 мин"],
+                        ["Таблица маршрутизации", "19 мин"],
+                        ["Практика: путь через роутер", "23 мин"],
+                    ],
+                },
+                13: {
+                    title: "Путь пакета",
+                    description: "Собираем всё вместе и пошагово разбираем путь пакета от клиента до удалённого сервиса.",
+                    icon: "bx-git-branch",
+                    lessons: [
+                        ["Старт пакета на хосте", "10 мин"],
+                        ["Переход через локальный сегмент", "15 мин"],
+                        ["Маршрут до внешней сети", "18 мин"],
+                        ["Ответный путь", "16 мин"],
+                        ["Сценарий end-to-end", "25 мин"],
+                    ],
+                },
+                14: {
+                    title: "Модель OSI",
+                    description: "Вводим модель OSI как удобную карту для понимания сетевых процессов и диагностики.",
+                    icon: "bx-layer",
+                    lessons: [
+                        ["Зачем нужна модель OSI", "9 мин"],
+                        ["Семь уровней", "14 мин"],
+                        ["Где в жизни помогает OSI", "12 мин"],
+                        ["OSI в диагностике", "15 мин"],
+                        ["Мини-квиз по модели", "10 мин"],
+                    ],
+                },
+                15: {
+                    title: "Уровни OSI",
+                    description: "Отдельно разбираем назначение каждого уровня OSI и типичные задачи на каждом из них.",
+                    icon: "bx-layer-plus",
+                    lessons: [
+                        ["Физический уровень", "10 мин"],
+                        ["Канальный и сетевой", "15 мин"],
+                        ["Транспортный", "12 мин"],
+                        ["Сеансовый и прикладной", "14 мин"],
+                        ["Проверка по уровням", "11 мин"],
+                    ],
+                },
+                16: {
+                    title: "Модель TCP/IP",
+                    description: "Переходим к практической модели TCP/IP и связываем её с реальной сетевой эксплуатацией.",
+                    icon: "bx-cube",
+                    lessons: [
+                        ["Структура TCP/IP", "10 мин"],
+                        ["Четыре уровня", "12 мин"],
+                        ["Как TCP/IP используется в сети", "16 мин"],
+                        ["Связь с реальными протоколами", "14 мин"],
+                        ["Квиз по TCP/IP", "9 мин"],
+                    ],
+                },
+                17: {
+                    title: "OSI vs TCP/IP",
+                    description: "Сопоставляем две модели и учимся быстро переключаться между академическим и практическим взглядом.",
+                    icon: "bx-shuffle",
+                    lessons: [
+                        ["Сходства моделей", "8 мин"],
+                        ["Главные отличия", "12 мин"],
+                        ["Сопоставление уровней", "15 мин"],
+                        ["Когда использовать какую модель", "14 мин"],
+                        ["Проверка сопоставления", "10 мин"],
+                    ],
+                },
+                18: {
+                    title: "Протоколы и уровни",
+                    description: "Располагаем ключевые протоколы по уровням и строим карту зависимостей между ними.",
+                    icon: "bx-collection",
+                    lessons: [
+                        ["Ethernet, IP, TCP, UDP", "11 мин"],
+                        ["Протоколы по уровням", "14 мин"],
+                        ["Примеры сетевых стеков", "16 мин"],
+                        ["Как читать стек протоколов", "14 мин"],
+                        ["Мини-практика", "12 мин"],
+                    ],
+                },
+                19: {
+                    title: "Инкапсуляция",
+                    description: "Пошагово разбираем, как данные упаковываются в заголовки на каждом уровне.",
+                    icon: "bx-package",
+                    lessons: [
+                        ["Что такое инкапсуляция", "10 мин"],
+                        ["Добавление заголовков", "14 мин"],
+                        ["Декапсуляция на приёме", "13 мин"],
+                        ["Где это видно в трафике", "16 мин"],
+                        ["Практика по разбору пакета", "22 мин"],
+                    ],
+                },
+                20: {
+                    title: "Связь протоколов",
+                    description: "Показываем, как Ethernet, IP, TCP, UDP и приложения работают как единая цепочка.",
+                    icon: "bx-link-alt",
+                    lessons: [
+                        ["Роль каждого протокола", "11 мин"],
+                        ["Передача данных слоями", "15 мин"],
+                        ["Где возникает зависимость", "14 мин"],
+                        ["Примеры end-to-end", "17 мин"],
+                        ["Итоговый разбор цепочки", "21 мин"],
+                    ],
+                },
+                21: {
+                    title: "Оборудование",
+                    description: "Собираем общую картину по сетевому оборудованию и его месту в архитектуре.",
+                    icon: "bx-devices",
+                    lessons: [
+                        ["Виды сетевого оборудования", "10 мин"],
+                        ["Где что используется", "14 мин"],
+                        ["Роли в операторской сети", "16 мин"],
+                        ["Сравнение устройств", "13 мин"],
+                        ["Быстрая проверка", "10 мин"],
+                    ],
+                },
+                22: {
+                    title: "Коммутатор",
+                    description: "Разбираем назначение коммутатора и его работу в локальном сегменте.",
+                    icon: "bx-git-merge",
+                    lessons: [
+                        ["Зачем нужен switch", "9 мин"],
+                        ["L2-пересылка", "13 мин"],
+                        ["MAC-таблица и flooding", "17 мин"],
+                        ["Ошибки в сегменте", "14 мин"],
+                        ["Практика на switch", "20 мин"],
+                    ],
+                },
+                23: {
+                    title: "Маршрутизатор",
+                    description: "Изучаем назначение роутера и то, как он соединяет разные сети между собой.",
+                    icon: "bx-directions",
+                    lessons: [
+                        ["Назначение роутера", "10 мин"],
+                        ["L3-путь пакета", "14 мин"],
+                        ["Шлюз по умолчанию", "16 мин"],
+                        ["Маршруты и next hop", "18 мин"],
+                        ["Практика по роутеру", "22 мин"],
+                    ],
+                },
+                24: {
+                    title: "Межсетевой экран",
+                    description: "Показываем роль firewall в фильтрации трафика и защите сетевых сегментов.",
+                    icon: "bx-shield-quarter",
+                    lessons: [
+                        ["Что делает firewall", "9 мин"],
+                        ["Фильтрация по правилам", "13 мин"],
+                        ["Зоны безопасности", "15 мин"],
+                        ["Примеры политик", "16 мин"],
+                        ["Мини-сценарий по доступу", "19 мин"],
+                    ],
+                },
+                25: {
+                    title: "Точка доступа",
+                    description: "Разбираем роль беспроводного доступа и как Wi‑Fi встраивается в проводную сеть.",
+                    icon: "bx-wifi",
+                    lessons: [
+                        ["Что такое AP", "8 мин"],
+                        ["Wi‑Fi и проводная сеть", "12 мин"],
+                        ["SSID и клиенты", "14 мин"],
+                        ["Типовые ошибки доступа", "15 мин"],
+                        ["Практика по беспроводной сети", "20 мин"],
+                    ],
+                },
+                26: {
+                    title: "Сервер в сети",
+                    description: "Смотрим на сервер как на сетевой узел, сервисную точку и источник приложений.",
+                    icon: "bx-data",
+                    lessons: [
+                        ["Роль сервера", "10 мин"],
+                        ["Сетевые сервисы на сервере", "13 мин"],
+                        ["Как клиенты его находят", "15 мин"],
+                        ["Сервер и адресация", "14 мин"],
+                        ["Проверка связности с сервером", "18 мин"],
+                    ],
+                },
+                27: {
+                    title: "BNG / BRAS",
+                    description: "Вводим операторский узел BNG/BRAS и его роль в абонентском доступе провайдера.",
+                    icon: "bx-broadcast",
+                    lessons: [
+                        ["Что такое BNG", "11 мин"],
+                        ["Абонентский доступ", "14 мин"],
+                        ["Аутентификация и сессии", "17 мин"],
+                        ["Где BNG стоит в сети", "15 мин"],
+                        ["Обзор роли в ISP", "18 мин"],
+                    ],
+                },
+                28: {
+                    title: "Топологии сети",
+                    description: "Завершаем блок разбором сетевых топологий и их влияния на отказоустойчивость и масштабирование.",
+                    icon: "bx-shape-polygon",
+                    lessons: [
+                        ["Шина, звезда, кольцо", "11 мин"],
+                        ["Дерево и mesh", "13 мин"],
+                        ["Плюсы и минусы топологий", "16 мин"],
+                        ["Топология в операторской сети", "17 мин"],
+                        ["Итоговая практика", "21 мин"],
+                    ],
+                },
+            };
+
+            const panel = document.getElementById("course-module-panel");
+            const panelClose = document.getElementById("course-panel-close");
+            const panelKicker = document.getElementById("course-panel-kicker");
+            const panelTitle = document.getElementById("course-panel-title");
+            const panelDescription = document.getElementById("course-panel-description");
+            const panelCount = document.getElementById("course-panel-count");
+            const panelLessons = document.getElementById("course-panel-lessons");
+            const panelCta = document.getElementById("course-panel-cta");
+            const panelBadge = panel?.querySelector(".course-preview__panel-badge i");
+            const pills = Array.from(document.querySelectorAll(".course-module-pill"));
+            const track = document.querySelector(".course-preview__map-track");
+            const defaultModuleId = pills.findIndex((pill) => pill.classList.contains("course-module-pill--active")) + 1 || 1;
+            let currentModuleId = defaultModuleId;
+
+            pills.forEach((pill, index) => {
+                pill.dataset.moduleId = String(index + 1);
+                pill.setAttribute("role", "button");
+                pill.setAttribute("tabindex", "0");
+                pill.setAttribute("aria-controls", "course-module-panel");
+                pill.setAttribute("aria-expanded", "false");
+            });
+
+            function syncPillState(activeModuleId) {
+                pills.forEach((pill, index) => {
+                    const isActive = index + 1 === activeModuleId;
+                    pill.classList.toggle("course-module-pill--active", isActive);
+                    pill.setAttribute("aria-expanded", isActive && !panel?.hidden ? "true" : "false");
+
+                    const target = pill.querySelector(".course-module-pill__target");
+                    const status = pill.querySelector(".course-module-pill__status");
+
+                    if (isActive) {
+                        if (!target) {
+                            const marker = document.createElement("span");
+                            marker.className = "course-module-pill__target";
+                            status?.replaceWith(marker);
+                        }
+                    } else if (!status) {
+                        const marker = document.createElement("span");
+                        marker.className = "course-module-pill__status";
+                        marker.innerHTML = pill.classList.contains("course-module-pill--locked")
+                            ? "<i class='bx bx-lock-alt'></i>"
+                            : "<i class='bx bx-check'></i>";
+                        target?.replaceWith(marker);
+                    }
+                });
+            }
+
+            function closeModulePanel() {
+                if (!panel) return;
+
+                const finalizeClose = () => {
+                    panel.classList.remove("course-preview__panel--left", "course-preview__panel--right", "is-panel-open");
+                    panel.style.removeProperty("--panel-offset");
+                    syncPillState(currentModuleId);
+                };
+
+                if (window.SiteAnimations?.closePanel) {
+                    window.SiteAnimations.closePanel(panel, finalizeClose);
+                } else {
+                    panel.hidden = true;
+                    finalizeClose();
+                }
+            }
+
+            function renderModule(moduleId) {
+                const data = moduleDetails[moduleId];
+                const activePill = pills[moduleId - 1];
+                if (!data || !panel || !track || !activePill) return;
+                if (!panel.hidden && currentModuleId === moduleId) {
+                    closeModulePanel();
+                    return;
+                }
+
+                currentModuleId = moduleId;
+
+                panelKicker.textContent = `Модуль ${moduleId}`;
+                panelTitle.textContent = data.title;
+                panelDescription.textContent = data.description;
+                panelCount.textContent = String(data.lessons.length);
+                panelCta.textContent = `Перейти к модулю ${moduleId}`;
+                if (panelBadge) {
+                    panelBadge.className = `bx ${data.icon}`;
+                }
+
+                panelLessons.innerHTML = "";
+
+                data.lessons.forEach(([title, duration], lessonIndex) => {
+                    const item = document.createElement("div");
+                    item.className = `course-preview__lesson ${lessonIndex === 0 ? "is-current" : ""}`;
+                    item.innerHTML = `
+                        <span class="course-preview__lesson-play"><i class='bx bx-play'></i></span>
+                        <span class="course-preview__lesson-title">${title}</span>
+                        <span class="course-preview__lesson-meta"><i class='bx bx-time-five'></i>${duration}</span>
+                        <span class="course-preview__lesson-dot"></span>
+                    `;
+                    panelLessons.appendChild(item);
+                });
+
+                syncPillState(currentModuleId);
+
+                panel.classList.toggle("course-preview__panel--left", activePill.classList.contains("course-module-pill--left"));
+                panel.classList.toggle("course-preview__panel--right", activePill.classList.contains("course-module-pill--right"));
+                panel.style.setProperty("--panel-offset", getComputedStyle(activePill).getPropertyValue("--route-offset").trim() || "110px");
+                track.insertBefore(panel, activePill.nextSibling);
+                if (window.SiteAnimations?.openPanel) {
+                    window.SiteAnimations.openPanel(panel);
+                } else {
+                    panel.hidden = false;
+                    requestAnimationFrame(() => panel.classList.add("is-panel-open"));
+                }
+
+                requestAnimationFrame(() => {
+                    panel.scrollIntoView({ block: "nearest", behavior: "smooth" });
+                });
+            }
+
+            pills.forEach((pill) => {
+                const activate = () => renderModule(Number(pill.dataset.moduleId));
+                pill.addEventListener("click", activate);
+                pill.addEventListener("keydown", (event) => {
+                    if (event.key === "Enter" || event.key === " ") {
+                        event.preventDefault();
+                        activate();
+                    }
+                });
+            });
+
+            panelClose?.addEventListener("click", closeModulePanel);
+
+            syncPillState(currentModuleId);
+
+        })();
+    </script>
+</body>
+
+</html>
